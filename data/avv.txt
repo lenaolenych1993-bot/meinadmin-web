@@ -1,5 +1,5 @@
 Vertrag zur Auftragsverarbeitung (AVV) – MeinAdmin
-Standardvertrag zur Auftragsverarbeitung nach Art. 28 DSGVO für alle Unternehmen, die MeinAdmin geschäftlich nutzen. Unternehmen schließen ihn direkt in der App ab (Profil → Für Unternehmen). Version 1.1, Stand 29.11.2026.
+Standardvertrag zur Auftragsverarbeitung nach Art. 28 DSGVO für alle Unternehmen, die MeinAdmin geschäftlich nutzen. Unternehmen schließen ihn direkt in der App ab (Profil → Für Unternehmen). Version 1.2, Stand 11.12.2026.
 
 Vertragsparteien
 zwischen
@@ -24,6 +24,7 @@ Art und Zweck der Verarbeitung
 Speichern hochgeladener Fotos und PDF-Dokumente
 Texterkennung und Analyse der Dokumente durch eine KI (Erklärung, Fristen, Beträge, Verwendungszweck, Absender)
 Beantwortung von Fragen zu gespeicherten Dokumenten im KI-Chat
+Erstellung von Antwortentwürfen zu einem Dokument („Antwort vorbereiten“) auf Anforderung des Nutzers
 Verwaltung von Aufgaben, Fristen, Zahlungen und Erinnerungen
 Bereitstellung, Sicherung und Löschung dieser Daten
 Arten der personenbezogenen Daten
@@ -108,7 +109,7 @@ Bereich	Maßnahmen bei MeinAdmin
 Zutrittskontrolle (Rechenzentren)	Keine eigenen Server. Hosting in Rechenzentren von Supabase (Amazon Web Services) und OpenAI mit physischer Zugangskontrolle; Nachweis durch deren Zertifizierungen (u. a. SOC 2).
 Zugangskontrolle (Systeme)	Anmeldung der Nutzer mit E-Mail und Passwort oder über Apple / Google; optional Entsperren der App per Face ID / Fingerabdruck. Administrative Konten (Supabase, OpenAI, GitHub, Expo, App Store Connect) nur für den Auftragnehmer, geschützt durch Zwei-Faktor-Authentifizierung.
 Zugriffskontrolle (Daten)	Row Level Security in der Datenbank: jedes Konto kann nur eigene Datensätze lesen und ändern. Dateispeicher nicht öffentlich; Zugriff nur auf den Ordner des eigenen Kontos. Serverfunktionen prüfen bei jeder Anfrage das Anmelde-Token. Zugangsschlüssel liegen nur in geschützten Umgebungsvariablen, nicht im Programmcode.
-Weitergabekontrolle	Übertragung ausschließlich verschlüsselt per TLS (HTTPS). An OpenAI gehen nur die Dokumentseiten bzw. Chat-Fragen mit Analyseanweisung, ohne Name oder E-Mail-Adresse des Nutzers, mit der Einstellung, dass keine Antworten gespeichert werden (store: false).
+Weitergabekontrolle	Übertragung ausschließlich verschlüsselt per TLS (HTTPS). An OpenAI gehen nur die Dokumentseiten, Chat-Fragen bzw. die Angaben für einen Antwortentwurf mit der jeweiligen Anweisung, ohne Konto-ID oder Konto-E-Mail-Adresse des Nutzers, mit der Einstellung, dass keine Antworten gespeichert werden (store: false). Name und Anschrift werden nur übermittelt, wenn der Nutzer sie selbst für einen Antwortentwurf einträgt.
 Verschlüsselung	Speicherung von Datenbank, Dateien und Backups beim Hosting-Anbieter verschlüsselt (AES-256).
 Eingabekontrolle	Dokumente, Aufgaben und Zahlungen werden mit Konto-ID und Zeitstempel gespeichert. Serverprotokolle enthalten keine Dokumentinhalte, nur technische Fehlermeldungen.
 Trennungskontrolle	Logische Trennung der Daten je Konto durch Row Level Security; keine gemeinsame Nutzung von Daten zwischen Konten, außer bei ausdrücklicher Freigabe in der Familienfunktion.
@@ -119,7 +120,7 @@ Auftragskontrolle	Auftragsverarbeitungsverträge mit Standardvertragsklauseln mi
 Anlage 2: Genehmigte Unterauftragsverarbeiter
 Unternehmen	Leistung	Ort der Verarbeitung	Garantien
 [Supabase](https://supabase.com/legal/customer-resources/data-processing-addendum) (Supabase Pte. Ltd., Singapur)	Anmeldung, Datenbank, Dateispeicher, Serverfunktionen, Backups	Daten, Dateien und Backups in der Region Frankfurt am Main, Deutschland (AWS eu-central-1). Technische Protokolle laut Anbieter in der EU. Supportzugriff und Kontoverwaltung auch aus den USA und Singapur möglich.	Auftragsverarbeitungsvertrag (DPA) mit EU-Standardvertragsklauseln
-[OpenAI](https://openai.com/policies/data-processing-addendum) (OpenAI Ireland Ltd., Dublin)	KI-Analyse von Dokumentseiten und Beantwortung von Chat-Fragen	Verarbeitung auch in den USA möglich. Keine Nutzung zum Modelltraining. Speicherung von Anfragen bis zu 30 Tage zur Missbrauchserkennung, danach Löschung.	Auftragsverarbeitungsvertrag (DPA) mit EU-Standardvertragsklauseln
+[OpenAI](https://openai.com/policies/data-processing-addendum) (OpenAI Ireland Ltd., Dublin)	KI-Analyse von Dokumentseiten, Beantwortung von Chat-Fragen und Erstellung von Antwortentwürfen	Verarbeitung auch in den USA möglich. Keine Nutzung zum Modelltraining. Speicherung von Anfragen bis zu 30 Tage zur Missbrauchserkennung, danach Löschung.	Auftragsverarbeitungsvertrag (DPA) mit EU-Standardvertragsklauseln
 Google (Gmail)	E-Mail-Support, nur wenn der Auftraggeber selbst schreibt	Laut Anbieter	Nutzungs- und Datenschutzbedingungen von Google
 Apple und Google verarbeiten Zahlungs- und Abonnementdaten bei In-App-Käufen als eigene Verantwortliche und sind daher keine Unterauftragsverarbeiter.
 
