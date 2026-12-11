@@ -17,23 +17,23 @@ main{padding:24px 0 60px}.card{background:#fff;border-radius:16px;padding:20px 2
 .btn{display:inline-block;background:#2456d9;color:#fff;padding:10px 18px;border-radius:12px;text-decoration:none;font-weight:600;margin:4px 8px 4px 0}
 details{background:#fff;border-radius:14px;padding:14px 18px;margin:0 0 10px;box-shadow:0 2px 10px rgba(20,33,61,.05)}summary{font-weight:600;cursor:pointer}"""
 L = {
- 'de': dict(home='Support', privacy='Datenschutz', terms='Nutzungsbedingungen', avv='AVV', other='English', stand='Stand',
+ 'de': dict(home='Support', privacy='Datenschutz', terms='Nutzungsbedingungen', imprint='Impressum', avv='AVV', other='English', stand='Stand',
    intro='MeinAdmin erklärt Briefe von Ämtern, Behörden und Firmen in deiner Sprache – mit Betrag, Frist und nächstem Schritt.',
    contact='Kontakt & Support', contactBody='Schreib uns bei Fragen, Problemen oder Wünschen:', faq='Häufige Fragen',
    del_t='Konto und Daten löschen', del_b='In der App: Profil → Konto löschen. Dabei werden dein Konto, deine Dokumente und alle zugehörigen Daten gelöscht. Du kannst die Löschung auch per E-Mail an uns verlangen.',
    app='MeinAdmin im App Store'),
- 'en': dict(home='Support', privacy='Privacy', terms='Terms of use', avv='DPA (AVV)', other='Deutsch', stand='Last updated',
+ 'en': dict(home='Support', privacy='Privacy', terms='Terms of use', imprint='Imprint', avv='DPA (AVV)', other='Deutsch', stand='Last updated',
    intro='MeinAdmin explains letters from German authorities and companies in your language – with amount, deadline and next step.',
    contact='Contact & support', contactBody='Write to us with questions, problems or requests:', faq='FAQ',
    del_t='Delete account and data', del_b='In the app: Profile → Delete account. This deletes your account, your documents and all related data. You can also request deletion by email.',
    app='MeinAdmin on the App Store'),
 }
-PAGES = {'home': ('index.html', 'en.html'), 'privacy': ('privacy.html', 'privacy-en.html'), 'terms': ('terms.html', 'terms-en.html')}
+PAGES = {'home': ('index.html', 'en.html'), 'privacy': ('privacy.html', 'privacy-en.html'), 'terms': ('terms.html', 'terms-en.html'), 'imprint': ('impressum.html', 'imprint.html')}
 def esc(s): return html.escape(s)
 def para(body): return ''.join(f'<p>{esc(p)}</p>' for p in body.split('\n\n'))
 def layout(lang, key, title, sub, content):
     t = L[lang]; i = 0 if lang == 'de' else 1; other = 1 - i
-    nav = ''.join(f'<a href="{PAGES[k][i]}" class="{"on" if k == key else ""}">{t[k]}</a>' for k in ('home', 'privacy', 'terms'))
+    nav = ''.join(f'<a href="{PAGES[k][i]}" class="{"on" if k == key else ""}">{t[k]}</a>' for k in ('home', 'privacy', 'terms', 'imprint'))
     nav += f'<a href="avv.html" class="{"on" if key == "avv" else ""}">{t["avv"]}</a>' if lang == 'de' else ''
     nav += '' if key not in PAGES else f'<a href="{PAGES[key][other]}" lang="{"en" if lang=="de" else "de"}">{t["other"]}</a>'
     if key not in PAGES: i, other = 0, 0
@@ -104,4 +104,10 @@ if mode == 'table': card.append('</table></div>')
 flush()
 write('avv.html', layout('de', 'avv', title, intro, ''.join(out)))
 
+
+IMP = json.load(open(os.path.join(ROOT, 'data', 'imprint.json'), encoding='utf8'))
+for lang in ('de', 'en'):
+    i = 0 if lang == 'de' else 1
+    body = ''.join(f'<section class="card"><h2>{esc(s["title"])}</h2>{para(s["body"])}</section>' for s in IMP[lang])
+    write(PAGES['imprint'][i], layout(lang, 'imprint', L[lang]['imprint'], '', body))
 print('built')
