@@ -1,0 +1,102 @@
+{
+ "de": [
+  {
+   "title": "Geltungsbereich und Zustimmung",
+   "body": "Durch die Nutzung dieser App stimmst du diesen Nutzungsbedingungen zu."
+  },
+  {
+   "title": "Nutzungsberechtigung",
+   "body": "Du musst mindestens 16 Jahre alt sein, um diese App zu nutzen."
+  },
+  {
+   "title": "Dein Konto",
+   "body": "Du bist für die Sicherheit deines Kontos und aller Aktivitäten verantwortlich."
+  },
+  {
+   "title": "Lizenz",
+   "body": "Wir gewähren dir eine widerrufliche, nicht-exklusive Lizenz zur Nutzung der App."
+  },
+  {
+   "title": "KI-Genauigkeit",
+   "body": "MeinAdmin nutzt KI, um Dokumente zusammenzufassen und Angaben zu erkennen. Ergebnisse können falsch oder unvollständig sein. Prüfe insbesondere Fristen, Beträge und erforderliche Schritte im Originaldokument. Erinnerungen sind eine zusätzliche Hilfe und ersetzen diese Prüfung nicht."
+  },
+  {
+   "title": "Keine Rechtsberatung",
+   "body": "MeinAdmin bietet keine Rechts-, Steuer- oder Finanzberatung und ist keine Behörde. Erklärungen dienen der allgemeinen Information und Organisation. Wende dich bei Fragen, die eine individuelle fachliche Beurteilung erfordern, an eine qualifizierte Beratungsstelle."
+  },
+  {
+   "title": "Verbotene Handlungen",
+   "body": "Missbrauch der App, automatisierte Abfragen oder Versuche, Daten zu manipulieren, sind untersagt."
+  },
+  {
+   "title": "Gebühren",
+   "body": "MeinAdmin bietet einen kostenlosen Tarif und optionale kostenpflichtige Abonnements. Verfügbarkeit, Funktionen, Nutzungslimits, Preis und Abrechnungszeitraum werden vor dem Kauf angezeigt. Abonnements verlängern sich automatisch, sofern sie nicht nach den beim Kauf angezeigten Bedingungen gekündigt werden. Verwaltung und Kündigung erfolgen über den Store, in dem das Abonnement abgeschlossen wurde. Das Löschen der App oder des MeinAdmin-Kontos kündigt ein Store-Abonnement nicht automatisch. Für Preisänderungen gelten die gesetzlichen Vorgaben sowie die Mitteilungs- und Zustimmungsvorgaben des jeweiligen Stores. Gesetzliche Verbraucherrechte bleiben unberührt."
+  },
+  {
+   "title": "Datenschutz",
+   "body": "Die Verarbeitung deiner Daten richtet sich nach unserer Datenschutzerklärung."
+  },
+  {
+   "title": "Haftung",
+   "body": "Für unsere Haftung gelten die gesetzlichen Bestimmungen. Die Hinweise zu möglichen KI-Fehlern schließen gesetzliche Ansprüche nicht aus und schränken zwingende Verbraucherrechte nicht ein."
+  },
+  {
+   "title": "Änderungen",
+   "body": "Änderungen dieser Bedingungen erfolgen nur im gesetzlich zulässigen Rahmen. Über vorgeschlagene Änderungen bestehender Vertragsbedingungen informieren wir dich vorab und holen deine Zustimmung ein, soweit erforderlich. Die bloße Veröffentlichung einer neuen Fassung ändert einen bestehenden Vertrag nicht automatisch. Gesetzliche Informations-, Zustimmungs- und Kündigungsrechte bleiben unberührt."
+  },
+  {
+   "title": "Kontakt",
+   "body": "Olena Olenych\nmeinadmin.support@gmail.com"
+  }
+ ],
+ "en": [
+  {
+   "title": "Scope and acceptance",
+   "body": "By using this app, you agree to these terms of use."
+  },
+  {
+   "title": "Eligibility",
+   "body": "You must be at least 16 years old to use this app."
+  },
+  {
+   "title": "Your account",
+   "body": "You are responsible for the security of your account and all activities under it."
+  },
+  {
+   "title": "License",
+   "body": "We grant you a revocable, non-exclusive license to use the app."
+  },
+  {
+   "title": "AI accuracy",
+   "body": "MeinAdmin uses AI to summarize documents and identify information. Results may be incorrect or incomplete. In particular, check deadlines, amounts and required actions against the original document. Reminders provide additional assistance and do not replace this check."
+  },
+  {
+   "title": "No legal advice",
+   "body": "MeinAdmin does not provide legal, tax or financial advice and is not a government authority. Explanations are intended for general information and organization. Consult a qualified professional for questions requiring an individual professional assessment."
+  },
+  {
+   "title": "Prohibited actions",
+   "body": "Abuse of the app, automated queries, or attempts to manipulate data are prohibited."
+  },
+  {
+   "title": "Fees",
+   "body": "MeinAdmin offers a free plan and optional paid subscriptions. Availability, features, usage limits, price and billing period are shown before purchase. Subscriptions renew automatically unless canceled in accordance with the terms shown at purchase. Manage and cancel subscriptions through the store where they were purchased. Deleting the app or your MeinAdmin account does not automatically cancel a store subscription. Price changes are subject to applicable law and the notification and consent requirements of the relevant store. Statutory consumer rights remain unaffected."
+  },
+  {
+   "title": "Data protection",
+   "body": "Processing of your data is governed by our privacy policy."
+  },
+  {
+   "title": "Liability",
+   "body": "Our liability is governed by applicable law. Notices about possible AI errors do not exclude statutory claims or restrict mandatory consumer rights."
+  },
+  {
+   "title": "Changes",
+   "body": "These terms may be changed only as permitted by applicable law. We will notify you in advance of proposed changes to existing contract terms and obtain your consent where required. Publishing a new version alone does not automatically change an existing contract. Statutory rights to information, consent and termination remain unaffected."
+  },
+  {
+   "title": "Contact",
+   "body": "Olena Olenych\nmeinadmin.support@gmail.com"
+  }
+ ]
+}

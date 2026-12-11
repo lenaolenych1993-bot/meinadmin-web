@@ -1,0 +1,94 @@
+{
+ "de": [
+  {
+   "title": "1. Konto und Inhalte",
+   "body": "Für Registrierung, Anmeldung und Kontowiederherstellung verarbeiten wir deine E-Mail-Adresse, Zugangsdaten und eine Konto-ID. MeinAdmin speichert hochgeladene Fotos und PDF-Dokumente, daraus ermittelte Angaben und Erklärungen sowie Aufgaben, Fristen, Zahlungsbeträge und Bearbeitungsstände. Welche Dokumente du bereitstellst, entscheidest du selbst. Für die Kernfunktionen sind Konto- und Inhaltsdaten erforderlich; ohne sie können wir diese Funktionen nicht bereitstellen.\n\nWenn du dich mit Apple oder Google anmeldest, erhalten wir von Apple bzw. Google deine E-Mail-Adresse (bei Apple ggf. eine anonyme Weiterleitungsadresse), gegebenenfalls deinen Namen und eine Kennung deines Kontos dort. Ein Passwort speichern wir in diesem Fall nicht. Für die Anmeldung gelten zusätzlich die Datenschutzhinweise von Apple bzw. Google.\n\nDu kannst die App ohne Konto testen (Gastzugang). Dafür wird ein anonymes Konto ohne E-Mail-Adresse angelegt, mit dem du einen Brief analysieren lassen kannst; gespeichert wird der Brief erst, wenn du ein Konto erstellst. Gastzugänge, die nicht in ein Konto umgewandelt werden, löschen wir nach 7 Tagen."
+  },
+  {
+   "title": "2. KI-Analyse und Chat",
+   "body": "Wenn du eine Analyse startest, werden die ausgewählten Dokumentseiten über unseren Server an die OpenAI-API übermittelt. Bei einer Chat-Anfrage werden deine Frage, ein begrenzter Gesprächsverlauf und relevante Dokument-, Aufgaben- und Zahlungsinformationen übermittelt. Dazu können je nach Frage auch Informationen aus mehreren gespeicherten Dokumenten gehören. Die Ergebnisse werden dir in der App angezeigt; Dokumentanalysen werden deinem Konto zugeordnet gespeichert.\n\nDie Anfragen verwenden die Einstellung store: false. Das bedeutet nicht, dass keinerlei Speicherung beim Dienstleister erfolgt. OpenAI beschreibt für die API standardmäßig eine Aufbewahrung von Missbrauchsüberwachungsprotokollen von bis zu 30 Tagen, mit möglichen gesetzlichen oder sicherheitsbedingten Ausnahmen. API-Inhalte werden laut OpenAI standardmäßig nicht für das Modelltraining verwendet. Einzelheiten: OpenAI-Datenverarbeitung.\n\nStelle nur Inhalte bereit, die du verarbeiten lassen darfst. Entferne unnötige sensible Angaben und Daten anderer Personen vor dem Upload. KI-Ergebnisse können falsch sein; MeinAdmin trifft keine rechtsverbindlichen Entscheidungen über dich."
+  },
+  {
+   "title": "3. Hosting, Betrieb und Sicherheit",
+   "body": "Wir verwenden Supabase für Anmeldung, Datenbank, Dateispeicherung und Serverfunktionen. Technische Protokolle können IP-Adresse, daraus abgeleitete ungefähre Region, Geräte-/Clientinformationen, Anfragezeitpunkt, Konto- und Anfragekennungen, Laufzeiten und Fehler enthalten. Zudem speichern wir die Nutzung von Dokumentanalysen und KI-Fragen zur Durchsetzung der Tariflimits. Diese Informationen dienen dem Betrieb, der Fehlerbehebung und dem Schutz vor Missbrauch, nicht der verhaltensbasierten Werbung."
+  },
+  {
+   "title": "4. Familienfunktion und Abonnements",
+   "body": "Bei Nutzung der Familienfunktion verarbeiten wir Gruppenmitgliedschaften, Einladungsadressen und Freigaben. Andere Gruppenmitglieder erhalten Zugriff auf ausdrücklich freigegebene Dokumente und zugehörige Informationen. Bereits heruntergeladene oder kopierte Inhalte können durch den Widerruf einer Freigabe nicht zurückgerufen werden.\n\nWenn du ein Apple-Abonnement abschließt oder wiederherstellst, verarbeiten wir Kauf-/Transaktionskennungen, Produkt, Laufzeit und Abonnementstatus sowie die Zuordnung zu deinem MeinAdmin-Konto. Apple wickelt die Zahlung ab; wir erhalten dabei keine vollständigen Karten- oder Bankkontodaten. Dies betrifft Abonnementzahlungen, nicht etwa Bankangaben, die du selbst in Dokumenten hochlädst.\n\nWenn ein Unternehmen in der App einen Vertrag zur Auftragsverarbeitung (AVV) abschließt, speichern wir Firma, Anschrift, Name der bestätigenden Person, E-Mail-Adresse, Zeitpunkt und Vertragsversion als Nachweis (Art. 6 Abs. 1 lit. c DSGVO). Für Dokumente, die Unternehmen hochladen, handeln wir als Auftragsverarbeiter nach diesem AVV."
+  },
+  {
+   "title": "5. Gerätefunktionen und Support",
+   "body": "Kamera und Foto-/Dateiauswahl werden für von dir ausgewählte Uploads verwendet. Erinnerungen werden über die Mitteilungsfunktionen deines Geräts geplant. Die optionale biometrische Entsperrung erfolgt über das Betriebssystem; MeinAdmin erhält keine Gesichtsbilder oder biometrischen Vorlagen daraus. Bei einer Supportanfrage verarbeiten wir deine E-Mail-Adresse und die von dir mitgeteilten Informationen. Unser Supportpostfach wird über Gmail bereitgestellt.\n\nWenn du die App ohne Anmeldung startest oder den Beispielbrief öffnest, übermitteln wir ein anonymes Ereignis an unseren Server (Art des Ereignisses, Plattform, App-Version, App-Sprache, Zeitpunkt). So sehen wir, wie viele Personen die App vor der Registrierung nutzen. Dafür werden keine Nutzer-, Geräte- oder Werbekennungen verwendet und keine Informationen auf deinem Gerät gespeichert oder ausgelesen. Rechtsgrundlage ist unser berechtigtes Interesse an der Verbesserung der App (Art. 6 Abs. 1 lit. f DSGVO)."
+  },
+  {
+   "title": "6. Zwecke und Rechtsgrundlagen",
+   "body": "Soweit die DSGVO anwendbar ist, erfolgt die für Konto, Dokumentverwaltung, angeforderte KI-Funktionen, Familie und Abonnements notwendige Verarbeitung zur Vertragserfüllung bzw. Durchführung vorvertraglicher Maßnahmen (Art. 6 Abs. 1 lit. b). Betriebssicherheit, Missbrauchsschutz und erforderliche Fehlerprotokolle beruhen auf unserem berechtigten Interesse an einem sicheren, zuverlässigen Dienst (lit. f). Gesetzlich erforderliche Aufbewahrung erfolgt nach lit. c. Soweit eine gesonderte Einwilligung erforderlich ist und eingeholt wird, gilt lit. a; du kannst sie für die Zukunft widerrufen. Eine Geräteberechtigung allein ersetzt keine erforderliche datenschutzrechtliche Einwilligung."
+  },
+  {
+   "title": "7. Empfänger und internationale Verarbeitung",
+   "body": "Empfänger können unsere technischen Dienstleister Supabase und OpenAI, Apple bei Abonnements, Google beim E-Mail-Support sowie die von dir autorisierten Familienmitglieder sein. Bei gesetzlichen Verpflichtungen können zuständige Stellen Daten erhalten. Diese Anbieter und ihre Unterauftragnehmer können Daten außerhalb deines Wohnsitzlandes, insbesondere in den USA, verarbeiten. Die Verantwortliche ist unter der in Abschnitt 11 genannten ukrainischen Adresse erreichbar.\n\nSoweit die DSGVO internationale Übermittlungen regelt, sind dafür geeignete gesetzliche Grundlagen und Schutzmaßnahmen erforderlich, etwa ein anwendbarer Angemessenheitsbeschluss oder EU-Standardvertragsklauseln. Informationen zu den für deine Daten einschlägigen Dienstleistervereinbarungen und Schutzmaßnahmen kannst du über unseren Datenschutzkontakt anfordern. Weitere Informationen: Supabase, OpenAI, Apple und Google."
+  },
+  {
+   "title": "8. Aufbewahrung und Löschung",
+   "body": "Dein Konto kannst du unter Profil → Konto löschen löschen. Apple-Abonnements musst du separat kündigen.\n\nKontodaten und gespeicherte Inhalte werden für die Bereitstellung deines Kontos aufbewahrt, bis du sie löschst oder die Löschung anforderst, sofern keine weitere rechtliche Grundlage besteht. Einzelne Dokumente kannst du in der App löschen. Für die vollständige Kontolöschung oder Auskunft schreibe an unseren Datenschutzkontakt, möglichst von deiner Konto-E-Mail-Adresse. Zur Vermeidung unbefugter Löschungen können wir deine Berechtigung prüfen.\n\nSupportvorgänge werden so lange aufbewahrt, wie die Bearbeitung und gegebenenfalls die Klärung nachfolgender Ansprüche dies erfordern. Abonnementnachweise können für Vertragsabwicklung und gesetzliche Pflichten erforderlich bleiben. Technische Protokolle und Sicherungskopien unterliegen gesonderten Löschzyklen der eingesetzten Dienste; eine Löschung aus aktiven Datenbeständen bedeutet daher nicht zwingend sofortige Entfernung aus sämtlichen Backups. Über die für einen konkreten Datensatz geltenden Fristen geben wir auf Anfrage Auskunft. Für die OpenAI-Verarbeitung siehe Abschnitt 2."
+  },
+  {
+   "title": "9. Deine Rechte",
+   "body": "Soweit die gesetzlichen Voraussetzungen vorliegen, hast du Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch gegen eine Verarbeitung auf Grundlage berechtigter Interessen. Du kannst eine Einwilligung widerrufen und dich bei einer zuständigen Datenschutzaufsichtsbehörde beschweren, insbesondere an deinem Aufenthalts- oder Arbeitsort. Wende dich zur Ausübung deiner Rechte an den oben genannten Kontakt."
+  },
+  {
+   "title": "10. Diese Website",
+   "body": "Die Support- und Informationsseiten werden über ChatGPT Sites bereitgestellt. Beim Aufruf verarbeiten die Hostinganbieter technisch notwendige Verbindungsdaten, etwa IP-Adresse, Zeitpunkt, angeforderte Seite und Browserinformationen, um die Seite auszuliefern und abzusichern. Wir haben keine Werbetracker oder Besucheranalysedienste eingebaut. E-Mail-Links öffnen dein E-Mail-Programm; dabei gelten zusätzlich die Bedingungen deines E-Mail-Anbieters."
+  },
+  {
+   "title": "11. Verantwortliche und Kontakt",
+   "body": "Olena Olenych\n40 Bryhady Khartiia St., Apt. 73\n61099 Kharkiv\nUkraine\nmeinadmin.support@gmail.com\n\nVertreter in der EU (Art. 27 DSGVO):\nStanislaw Seibert\nHörnumstraße 4a\n22047 Hamburg\nDeutschland\n\nFür Datenschutzanfragen verwende bitte die oben genannte E-Mail-Adresse. Sende keine Passwörter oder vollständigen Zahlungsdaten."
+  }
+ ],
+ "en": [
+  {
+   "title": "1. Account and content",
+   "body": "For registration, sign-in and account recovery, we process your email address, authentication credentials and an account ID. MeinAdmin stores uploaded photos and PDFs, extracted information and explanations, tasks, deadlines, payment amounts and completion statuses. You choose which documents to provide. Account and content data are necessary for the corresponding core functions; we cannot provide those functions without them.\n\nIf you sign in with Apple or Google, we receive your email address from Apple or Google (with Apple possibly an anonymous relay address), possibly your name, and an identifier of your account there. In that case we do not store a password. Apple's or Google's privacy notices also apply to the sign-in.\n\nYou can try the app without an account (guest access). This creates an anonymous account without an email address that lets you analyse one letter; the letter is only saved once you create an account. Guest access that is not turned into an account is deleted after 7 days."
+  },
+  {
+   "title": "2. AI analysis and chat",
+   "body": "When you start an analysis, the selected document pages are sent through our server to the OpenAI API. Chat requests include your question, a limited conversation history and relevant document, task and payment information. Depending on the request, this may include information from several saved documents. Results appear in the app; document analyses are saved with your account.\n\nRequests use store: false. This does not mean that the provider retains no data at all. OpenAI describes default API abuse-monitoring retention of up to 30 days, subject to possible legal or security exceptions. According to OpenAI, API content is not used for model training by default. See OpenAI data controls.\n\nOnly provide content you are entitled to process. Remove unnecessary sensitive information and other people's data before uploading. AI results may be incorrect; MeinAdmin does not make legally binding decisions about you."
+  },
+  {
+   "title": "3. Hosting, operation and security",
+   "body": "We use Supabase for authentication, database, file storage and server functions. Technical logs may contain IP addresses, approximate regions inferred from them, device/client information, request times, account and request identifiers, execution times and errors. We also record document-analysis and AI-question usage to enforce plan limits. These records support operation, troubleshooting and abuse prevention, not behavioural advertising."
+  },
+  {
+   "title": "4. Family features and subscriptions",
+   "body": "Family features process membership, invitation email addresses and sharing permissions. Other group members can access explicitly shared documents and related information. Revoking access cannot retrieve copies already downloaded or saved by others.\n\nIf you purchase or restore an Apple subscription, we process purchase/transaction identifiers, product, duration, subscription status and its association with your MeinAdmin account. Apple handles payment; we do not receive full card or bank-account details from subscription checkout. This does not cover bank details you choose to upload within documents.\n\nIf a business concludes a data processing agreement (AVV) in the app, we store the company, address, name of the confirming person, email address, time and agreement version as proof (Art. 6(1)(c) GDPR). For documents uploaded by businesses, we act as a processor under this agreement."
+  },
+  {
+   "title": "5. Device features and support",
+   "body": "The camera and photo/file picker are used for uploads you select. Reminders use your device's notification functions. Optional biometric unlocking is handled by the operating system; MeinAdmin does not receive facial images or biometric templates from it. Support requests contain your email address and the information you provide. Our support mailbox uses Gmail.\n\nWhen you open the app without signing in or open the example letter, we send an anonymous event to our server (type of event, platform, app version, app language, time). This shows us how many people use the app before signing up. No user, device or advertising identifiers are used, and no information is stored on or read from your device for this. The legal basis is our legitimate interest in improving the app (Art. 6(1)(f) GDPR)."
+  },
+  {
+   "title": "6. Purposes and legal bases",
+   "body": "Where the GDPR applies, processing necessary for accounts, document management, requested AI functions, family features and subscriptions is based on contract performance or pre-contractual steps (Article 6(1)(b)). Service security, abuse prevention and necessary error logs rely on our legitimate interest in a secure, reliable service (Article 6(1)(f)). Legally required retention relies on Article 6(1)(c). Where separate consent is required and obtained, Article 6(1)(a) applies; consent can be withdrawn for the future. A device permission alone does not replace any required data-protection consent."
+  },
+  {
+   "title": "7. Recipients and international processing",
+   "body": "Recipients may include Supabase and OpenAI as technical providers, Apple for subscriptions, Google for email support, and family members you authorise. Competent authorities may receive information when legally required. Providers and their subprocessors may process data outside your country, including in the United States. The controller can be contacted at the Ukrainian address in section 11.\n\nWhere GDPR international-transfer rules apply, transfers require an appropriate legal basis and safeguards, such as an applicable adequacy decision or EU Standard Contractual Clauses. Contact us for information about the provider agreements and safeguards applicable to your data. See also Supabase, OpenAI, Apple and Google."
+  },
+  {
+   "title": "8. Retention and deletion",
+   "body": "You can delete your account under Profile → Delete account. Cancel Apple subscriptions separately.\n\nAccount data and saved content are kept to provide your account until you delete them or request deletion, unless a further legal basis applies. You can delete individual documents in the app. For full account deletion or access requests, email our privacy contact, preferably from your account email address. We may verify your authority to prevent unauthorised deletion.\n\nSupport correspondence is retained as needed to handle the request and any subsequent claims. Subscription records may remain necessary for contract administration and legal obligations. Technical logs and backups follow the deletion cycles of the services used; deletion from active systems does not necessarily immediately remove every backup copy. Contact us for retention information concerning a particular record. For OpenAI processing, see section 2."
+  },
+  {
+   "title": "9. Your rights",
+   "body": "Subject to applicable legal conditions, you have rights of access, correction, erasure, restriction, portability and objection to processing based on legitimate interests. You may withdraw consent and complain to a competent supervisory authority, particularly where you live or work. Contact us using the details in section 11 to exercise your rights."
+  },
+  {
+   "title": "10. This website",
+   "body": "These support and information pages are hosted through ChatGPT Sites. Hosting providers process technical connection data, such as IP address, request time, requested page and browser information, to deliver and secure the site. We have not added advertising trackers or visitor analytics. Email links open your email application, whose provider's terms also apply."
+  },
+  {
+   "title": "11. Controller and contact",
+   "body": "Olena Olenych\n40 Bryhady Khartiia St., Apt. 73\n61099 Kharkiv\nUkraine\nmeinadmin.support@gmail.com\n\nEU representative (Art. 27 GDPR):\nStanislaw Seibert\nHörnumstraße 4a\n22047 Hamburg\nGermany\n\nUse the email address above for privacy requests. Do not send passwords or full payment credentials."
+  }
+ ]
+}

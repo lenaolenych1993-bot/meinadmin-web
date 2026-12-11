@@ -1,0 +1,54 @@
+{
+ "de": [
+  {
+   "q": "Was ist MeinAdmin?",
+   "a": "MeinAdmin analysiert deutsche Behörden- und Geschäftspost und erklärt sie verständlich."
+  },
+  {
+   "q": "Ist die KI-Analyse rechtlich bindend?",
+   "a": "Nein. MeinAdmin ist keine Rechtsberatung. Vergleiche wichtige Angaben immer mit dem Originaldokument."
+  },
+  {
+   "q": "Wie werden meine Daten geschützt?",
+   "a": "Daten werden verschlüsselt übertragen und gespeichert. Dokumente werden nicht zum Training von KI-Modellen verwendet."
+  },
+  {
+   "q": "Was kostet MeinAdmin?",
+   "a": "Es gibt einen kostenlosen Tarif sowie die Tarife ORGANIZE, SMART und FAMILY."
+  },
+  {
+   "q": "Kann ich meine Daten löschen?",
+   "a": "Ja. Dokumente, Chat-Verlauf und Kontodaten können in den Einstellungen gelöscht werden."
+  },
+  {
+   "q": "Wird mein Dokument automatisch übersetzt?",
+   "a": "Das Original bleibt unverändert. Nur die separate Erklärung wird in der gewählten Sprache angezeigt."
+  }
+ ],
+ "en": [
+  {
+   "q": "What is MeinAdmin?",
+   "a": "MeinAdmin analyses German official and business correspondence and explains it in plain language."
+  },
+  {
+   "q": "Is the AI analysis legally binding?",
+   "a": "No. MeinAdmin does not provide legal advice. Always compare important details with the original document."
+  },
+  {
+   "q": "How is my data protected?",
+   "a": "Data is encrypted in transit and at rest. Documents are not used to train AI models."
+  },
+  {
+   "q": "How much does MeinAdmin cost?",
+   "a": "A free plan and the ORGANIZE, SMART and FAMILY plans are available."
+  },
+  {
+   "q": "Can I delete my data?",
+   "a": "Yes. Documents, chat history and account data can be deleted in the settings."
+  },
+  {
+   "q": "Is my document translated automatically?",
+   "a": "The original remains unchanged. Only the separate explanation is shown in your selected language."
+  }
+ ]
+}
