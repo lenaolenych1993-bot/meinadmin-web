@@ -1,0 +1,126 @@
+Vertrag zur Auftragsverarbeitung (AVV) – MeinAdmin
+Standardvertrag zur Auftragsverarbeitung nach Art. 28 DSGVO für alle Unternehmen, die MeinAdmin geschäftlich nutzen. Unternehmen schließen ihn direkt in der App ab (Profil → Für Unternehmen). Version 1.1, Stand 29.11.2026.
+
+Vertragsparteien
+zwischen
+
+dem Unternehmen, das beim Abschluss in der App mit Firma, Anschrift und vertretungsberechtigter Person angegeben ist
+– nachfolgend „Auftraggeber“ –
+
+und
+
+Olena Olenych, Einzelunternehmerin (FOP) nach ukrainischem Recht, handelnd unter der Bezeichnung „MeinAdmin“
+40 Bryhady Khartiia St., Apt. 73, 61099 Kharkiv, Ukraine
+E-Mail: meinadmin.support@gmail.com
+– nachfolgend „Auftragnehmer“ –
+
+§ 1 Gegenstand und Dauer des Auftrags
+(1) Der Auftragnehmer stellt dem Auftraggeber die App MeinAdmin zur Verfügung. Mit der App können Dokumente fotografiert oder als PDF hochgeladen, mit Hilfe künstlicher Intelligenz erklärt und daraus Fristen, Beträge, Aufgaben und Erinnerungen erstellt werden. Dabei verarbeitet der Auftragnehmer personenbezogene Daten im Auftrag des Auftraggebers.
+
+(2) Der Vertrag gilt für die Dauer der Nutzung von MeinAdmin durch den Auftraggeber. Er endet automatisch mit der Löschung des Kontos bzw. mit dem Ende des Nutzungsvertrags. § 7 (Löschung und Rückgabe) gilt darüber hinaus.
+
+Art und Zweck der Verarbeitung
+
+Speichern hochgeladener Fotos und PDF-Dokumente
+Texterkennung und Analyse der Dokumente durch eine KI (Erklärung, Fristen, Beträge, Verwendungszweck, Absender)
+Beantwortung von Fragen zu gespeicherten Dokumenten im KI-Chat
+Verwaltung von Aufgaben, Fristen, Zahlungen und Erinnerungen
+Bereitstellung, Sicherung und Löschung dieser Daten
+Arten der personenbezogenen Daten
+
+Kontodaten der Nutzer des Auftraggebers: E-Mail-Adresse, Konto-ID
+Inhalte der hochgeladenen Dokumente, insbesondere Namen, Anschriften, Kontaktdaten, Bankverbindungen (IBAN), Vertrags-, Kunden-, Versicherungs- und Rechnungsnummern, Beträge, Fahrzeugdaten (z. B. Kennzeichen, Fahrzeug-Identifizierungsnummer)
+Daraus abgeleitete Angaben: Erklärungen, Fristen, Aufgaben, Zahlungsstatus
+Technische Protokolldaten: IP-Adresse, Zeitpunkt, Geräte- und Fehlerinformationen
+Besondere Kategorien personenbezogener Daten nach Art. 9 DSGVO (z. B. Gesundheitsdaten) sollen nicht hochgeladen werden. Das gilt auch, wenn solche Angaben in einem Dokument nur beiläufig enthalten sind (z. B. Angaben zu Verletzungen in einem Unfallbericht oder eine Arbeitsunfähigkeitsbescheinigung); solche Stellen macht der Auftraggeber vor dem Hochladen unkenntlich. Will der Auftraggeber Dokumente mit solchen Daten unverändert hochladen, ist dies vorher gesondert zu vereinbaren.
+
+Kategorien betroffener Personen
+
+Inhaber und Beschäftigte des Auftraggebers, die MeinAdmin nutzen
+weitere Beschäftigte des Auftraggebers (z. B. Fahrerinnen und Fahrer)
+Kundinnen, Kunden und Geschäftspartner des Auftraggebers
+Ansprechpartner von Banken, Versicherungen, Behörden und sonstigen Absendern
+§ 2 Weisungen und Pflichten des Auftragnehmers
+(1) Der Auftraggeber ist Verantwortlicher im Sinne von Art. 4 Nr. 7 DSGVO. Er entscheidet, welche Dokumente hochgeladen werden, und ist für die Rechtmäßigkeit der Verarbeitung verantwortlich.
+
+(2) Der Auftragnehmer verarbeitet die Daten nur auf dokumentierte Weisung des Auftraggebers. Als Weisung gelten dieser Vertrag, die Nutzung der Funktionen der App sowie Weisungen in Textform (z. B. E-Mail). Der Auftragnehmer verarbeitet die Daten nicht für eigene Zwecke und nutzt sie insbesondere nicht zum Training von KI-Modellen. Ausnahmen gelten nur, wenn der Auftragnehmer gesetzlich zur Verarbeitung verpflichtet ist; dann teilt er dies dem Auftraggeber vorher mit, sofern das Gesetz dies nicht verbietet.
+
+(3) Hält der Auftragnehmer eine Weisung für rechtswidrig, informiert er den Auftraggeber unverzüglich. Er darf die Ausführung aussetzen, bis der Auftraggeber die Weisung bestätigt oder ändert.
+
+(4) Der Auftragnehmer ist als Einzelunternehmerin in der Ukraine registriert, also außerhalb der EU. Die Daten werden ausschließlich in der EU gespeichert (Frankfurt am Main, Anlage 2). Die Inhaberin führt Wartung und Support tatsächlich von Hamburg (Deutschland) aus durch; ein Zugriff aus der Ukraine findet derzeit nicht statt. Ändert sich dies, informiert der Auftragnehmer den Auftraggeber vorher in Textform.
+
+(5) Da der Auftragnehmer in einem Drittland niedergelassen ist, gelten für die Verarbeitung die Standardvertragsklauseln der EU-Kommission (Durchführungsbeschluss (EU) 2021/914), Modul 2 (Verantwortlicher an Auftragsverarbeiter). Sie sind Bestandteil dieses Vertrags und werden mit ihm abgeschlossen. Die gewählten Optionen und die ausgefüllten Anhänge I bis III enthält das Dokument „Standardvertragsklauseln Modul 2 – Anhänge“, das der Auftragnehmer auf Anfrage bereitstellt. Bei Widersprüchen gehen die Standardvertragsklauseln vor. Zuständige Aufsichtsbehörde ist die des Mitgliedstaats des Auftraggebers.
+
+(6) Der Auftragnehmer hat folgenden Vertreter in der EU nach Art. 27 DSGVO benannt: Stanislaw Seibert, Hörnumstraße 4a, 22047 Hamburg, Deutschland, E-Mail: meinadmin.support@gmail.com. Eine Bewertung der Rechtslage in der Ukraine (Transfer Impact Assessment) stellt der Auftragnehmer auf Anfrage zur Verfügung.
+
+§ 3 Vertraulichkeit und Sicherheit
+(1) Der Auftragnehmer verpflichtet alle Personen, die Zugang zu den Daten haben, zur Vertraulichkeit. Derzeit hat nur der Auftragnehmer selbst Zugang.
+
+(2) Der Auftragnehmer trifft die technischen und organisatorischen Maßnahmen nach Art. 32 DSGVO, die in Anlage 1 beschrieben sind. Er darf sie an den Stand der Technik anpassen, solange das Schutzniveau nicht sinkt.
+
+§ 4 Unterauftragsverarbeiter
+(1) Der Auftraggeber genehmigt die in Anlage 2 genannten Unterauftragsverarbeiter.
+
+(2) Der Auftragnehmer informiert den Auftraggeber mindestens 14 Tage vorher in Textform, wenn er einen Unterauftragsverarbeiter hinzufügen oder ersetzen will. Der Auftraggeber kann innerhalb dieser Frist aus wichtigem datenschutzrechtlichem Grund widersprechen. Kommt keine Einigung zustande, kann der Auftraggeber den Nutzungsvertrag fristlos kündigen.
+
+(3) Der Auftragnehmer verpflichtet jeden Unterauftragsverarbeiter vertraglich zu denselben Datenschutzpflichten wie in diesem Vertrag.
+
+§ 5 Unterstützung des Auftraggebers
+(1) Der Auftragnehmer unterstützt den Auftraggeber dabei, Anfragen betroffener Personen zu beantworten (Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit, Widerspruch). Erhält der Auftragnehmer eine solche Anfrage direkt, leitet er sie unverzüglich an den Auftraggeber weiter.
+
+(2) Der Auftragnehmer unterstützt den Auftraggeber zudem bei der Sicherheit der Verarbeitung, bei Meldungen von Datenschutzverletzungen, bei Datenschutz-Folgenabschätzungen und bei Anfragen der Aufsichtsbehörde (Art. 32 bis 36 DSGVO).
+
+§ 6 Meldung von Datenschutzverletzungen
+Der Auftragnehmer meldet dem Auftraggeber eine Verletzung des Schutzes personenbezogener Daten unverzüglich, spätestens innerhalb von 24 Stunden nach Kenntnis. Die Meldung enthält, soweit bekannt, die Art der Verletzung, die betroffenen Daten und Personen, die wahrscheinlichen Folgen und die ergriffenen Maßnahmen.
+
+§ 7 Löschung und Rückgabe
+(1) Der Auftraggeber kann einzelne Dokumente jederzeit in der App löschen. Datei, erkannte Angaben, Aufgaben und Fristen werden dabei sofort aus Datenbank und Dateispeicher entfernt.
+
+(2) Nach Vertragsende löscht der Auftragnehmer alle Daten des Auftraggebers innerhalb von 30 Tagen, soweit keine gesetzliche Pflicht zur Aufbewahrung besteht. Auf Wunsch stellt er dem Auftraggeber die hochgeladenen Dateien vorher zum Download bereit.
+
+(3) Datensicherungen (Backups): Derzeit bestehen keine Datensicherungen; gelöschte Daten sind daher sofort endgültig entfernt. Sobald tägliche Datensicherungen eingerichtet sind (Anlage 1), bleiben gelöschte Daten in ihnen höchstens 7 Tage erhalten und werden danach automatisch und endgültig entfernt. Unabhängig davon speichert OpenAI Anfragen bis zu 30 Tage zur Missbrauchserkennung und löscht sie danach (Anlage 2).
+
+(4) Der Auftragnehmer bestätigt die Löschung auf Wunsch in Textform.
+
+§ 8 Nachweise und Kontrollen
+(1) Der Auftragnehmer stellt dem Auftraggeber auf Anfrage alle Informationen zur Verfügung, die zum Nachweis der Pflichten aus diesem Vertrag nötig sind.
+
+(2) Der Auftraggeber darf die Einhaltung dieses Vertrags nach vorheriger Ankündigung mit angemessener Frist (in der Regel 14 Tage) prüfen. Der Nachweis kann auch durch schriftliche Auskünfte sowie durch Zertifikate und Prüfberichte der Unterauftragsverarbeiter erbracht werden. Der Auftragnehmer selbst ist nicht zertifiziert; die Zertifizierungen beziehen sich auf Supabase, OpenAI und Amazon Web Services.
+
+§ 9 Haftung
+Für die Haftung gilt Art. 82 DSGVO.
+
+§ 10 Schlussbestimmungen
+(1) Änderungen und Ergänzungen bedürfen der Textform.
+
+(2) Bei Widersprüchen geht dieser Vertrag den Nutzungsbedingungen von MeinAdmin vor, soweit es um den Datenschutz geht.
+
+(3) Ist eine Bestimmung unwirksam, bleibt der Rest des Vertrags wirksam.
+
+(4) Es gilt deutsches Recht. Gerichtsstand ist Hamburg, soweit gesetzlich zulässig.
+
+(5) Der Vertrag kommt zustande, indem eine vertretungsberechtigte Person des Auftraggebers ihn in der App MeinAdmin elektronisch bestätigt (Art. 28 Abs. 9 DSGVO). Der Auftragnehmer speichert dabei Firma, Anschrift, Name der bestätigenden Person, Konto, Zeitpunkt und Vertragsversion. Der Auftraggeber kann den Vertragstext jederzeit in der App und auf dieser Seite abrufen.
+
+(6) Ändert der Auftragnehmer diesen Vertrag, informiert er den Auftraggeber in der App und per E-Mail. Die neue Version gilt, sobald der Auftraggeber sie bestätigt.
+
+Anlage 1: Technische und organisatorische Maßnahmen (Art. 32 DSGVO)
+Bereich	Maßnahmen bei MeinAdmin
+Zutrittskontrolle (Rechenzentren)	Keine eigenen Server. Hosting in Rechenzentren von Supabase (Amazon Web Services) und OpenAI mit physischer Zugangskontrolle; Nachweis durch deren Zertifizierungen (u. a. SOC 2).
+Zugangskontrolle (Systeme)	Anmeldung der Nutzer mit E-Mail und Passwort oder über Apple / Google; optional Entsperren der App per Face ID / Fingerabdruck. Administrative Konten (Supabase, OpenAI, GitHub, Expo, App Store Connect) nur für den Auftragnehmer, geschützt durch Zwei-Faktor-Authentifizierung.
+Zugriffskontrolle (Daten)	Row Level Security in der Datenbank: jedes Konto kann nur eigene Datensätze lesen und ändern. Dateispeicher nicht öffentlich; Zugriff nur auf den Ordner des eigenen Kontos. Serverfunktionen prüfen bei jeder Anfrage das Anmelde-Token. Zugangsschlüssel liegen nur in geschützten Umgebungsvariablen, nicht im Programmcode.
+Weitergabekontrolle	Übertragung ausschließlich verschlüsselt per TLS (HTTPS). An OpenAI gehen nur die Dokumentseiten bzw. Chat-Fragen mit Analyseanweisung, ohne Name oder E-Mail-Adresse des Nutzers, mit der Einstellung, dass keine Antworten gespeichert werden (store: false).
+Verschlüsselung	Speicherung von Datenbank, Dateien und Backups beim Hosting-Anbieter verschlüsselt (AES-256).
+Eingabekontrolle	Dokumente, Aufgaben und Zahlungen werden mit Konto-ID und Zeitstempel gespeichert. Serverprotokolle enthalten keine Dokumentinhalte, nur technische Fehlermeldungen.
+Trennungskontrolle	Logische Trennung der Daten je Konto durch Row Level Security; keine gemeinsame Nutzung von Daten zwischen Konten, außer bei ausdrücklicher Freigabe in der Familienfunktion.
+Verfügbarkeit	Betrieb beim Hosting-Anbieter in AWS-Rechenzentren. Derzeit keine Datensicherungen (Tarif Free). Spätestens mit Beginn der geschäftlichen Nutzung durch einen Auftraggeber Umstellung auf den Tarif Pro mit täglichen Sicherungen und 7 Tagen Aufbewahrung; der Auftragnehmer bestätigt die Umstellung in Textform. Region: Frankfurt am Main, Deutschland (AWS eu-central-1).
+Löschung	Löschen einzelner Dokumente in der App entfernt Datei und Datensätze sofort; Kontolöschung entfernt alle Daten und Dateien des Kontos.
+Auftragskontrolle	Auftragsverarbeitungsverträge mit Standardvertragsklauseln mit Supabase und OpenAI (Anlage 2).
+Überprüfung	Prüfung dieser Maßnahmen mindestens einmal jährlich und bei wesentlichen Änderungen der App.
+Anlage 2: Genehmigte Unterauftragsverarbeiter
+Unternehmen	Leistung	Ort der Verarbeitung	Garantien
+[Supabase](https://supabase.com/legal/customer-resources/data-processing-addendum) (Supabase Pte. Ltd., Singapur)	Anmeldung, Datenbank, Dateispeicher, Serverfunktionen, Backups	Daten, Dateien und Backups in der Region Frankfurt am Main, Deutschland (AWS eu-central-1). Technische Protokolle laut Anbieter in der EU. Supportzugriff und Kontoverwaltung auch aus den USA und Singapur möglich.	Auftragsverarbeitungsvertrag (DPA) mit EU-Standardvertragsklauseln
+[OpenAI](https://openai.com/policies/data-processing-addendum) (OpenAI Ireland Ltd., Dublin)	KI-Analyse von Dokumentseiten und Beantwortung von Chat-Fragen	Verarbeitung auch in den USA möglich. Keine Nutzung zum Modelltraining. Speicherung von Anfragen bis zu 30 Tage zur Missbrauchserkennung, danach Löschung.	Auftragsverarbeitungsvertrag (DPA) mit EU-Standardvertragsklauseln
+Google (Gmail)	E-Mail-Support, nur wenn der Auftraggeber selbst schreibt	Laut Anbieter	Nutzungs- und Datenschutzbedingungen von Google
+Apple und Google verarbeiten Zahlungs- und Abonnementdaten bei In-App-Käufen als eigene Verantwortliche und sind daher keine Unterauftragsverarbeiter.
+
+[Datenschutzerklärung](https://meinadmin-support.lenaolenych1993.chatgpt.site/privacy.html) · MeinAdmin

@@ -34,8 +34,9 @@ def para(body): return ''.join(f'<p>{esc(p)}</p>' for p in body.split('\n\n'))
 def layout(lang, key, title, sub, content):
     t = L[lang]; i = 0 if lang == 'de' else 1; other = 1 - i
     nav = ''.join(f'<a href="{PAGES[k][i]}" class="{"on" if k == key else ""}">{t[k]}</a>' for k in ('home', 'privacy', 'terms'))
-    nav += f'<a href="{meta["avvUrl"]}">{t["avv"]}</a>' if lang == 'de' else ''
-    nav += f'<a href="{PAGES[key][other]}" lang="{"en" if lang=="de" else "de"}">{t["other"]}</a>'
+    nav += f'<a href="avv.html" class="{"on" if key == "avv" else ""}">{t["avv"]}</a>' if lang == 'de' else ''
+    nav += '' if key not in PAGES else f'<a href="{PAGES[key][other]}" lang="{"en" if lang=="de" else "de"}">{t["other"]}</a>'
+    if key not in PAGES: i, other = 0, 0
     return f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)} – MeinAdmin</title><meta name="description" content="{esc(t['intro'])}"><link rel="icon" href="icon.png"><style>{CSS}</style></head>
 <body><header><div class="wrap"><a class="brand" href="{PAGES['home'][i]}"><img src="icon.png" alt="">MeinAdmin</a><nav>{nav}</nav><h1>{esc(title)}</h1>{f'<p class="sub">{esc(sub)}</p>' if sub else ''}</div></header>
@@ -56,4 +57,51 @@ for lang in ('de', 'en'):
 <h2 style="font-size:20px;margin:22px 0 10px">{t["faq"]}</h2>{faqs}
 <section class="card" style="margin-top:14px"><h2>{t["del_t"]}</h2><p>{t["del_b"]}</p></section>'''
     write(PAGES['home'][i], layout(lang, 'home', 'MeinAdmin', t['home'], body))
+
+# AVV (German only, verbatim from data/avv.txt; version 1.1)
+import re
+def link(t):
+    t = esc(t)
+    return re.sub(r'\[([^\]]+)\]\((https?://[^)]+)\)', r'<a href="\2">\1</a>', t)
+lines = open(os.path.join(ROOT, 'data', 'avv.txt'), encoding='utf8').read().split('\n')
+title, intro, rest = lines[0], lines[1], lines[2:]
+out = []; i = 0; LIST_HEADS = {'Art und Zweck der Verarbeitung', 'Arten der personenbezogenen Daten', 'Kategorien betroffener Personen'}
+card = []
+def flush():
+    if card: out.append('<section class="card">' + ''.join(card) + '</section>'); card.clear()
+mode = None
+for raw in rest:
+    ln = raw.rstrip()
+    if ln.startswith('[Datenschutzerkl'):
+        continue
+    if ln.startswith('§') or ln.startswith('Anlage') or ln == 'Vertragsparteien':
+        if mode == 'list': card.append('</ul>')
+        if mode == 'table': card.append('</table></div>')
+        flush(); mode = None; card.append(f'<h2>{esc(ln)}</h2>'); continue
+    if ln in LIST_HEADS:
+        if mode == 'list': card.append('</ul>')
+        mode = 'list'; card.append(f'<h3 style="font-size:16px;margin:14px 0 6px">{esc(ln)}</h3><ul>'); continue
+    if '\t' in ln:
+        cells = ln.split('\t')
+        if mode != 'table':
+            if mode == 'list': card.append('</ul>')
+            mode = 'table'; card.append('<div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%;font-size:14px;table-layout:fixed;word-wrap:break-word;hyphens:auto" lang="de">')
+            card.append('<tr>' + ''.join(f'<th style="text-align:left;border-bottom:2px solid #dbe1ec;padding:6px">{link(c)}</th>' for c in cells) + '</tr>'); continue
+        card.append('<tr>' + ''.join(f'<td style="vertical-align:top;border-bottom:1px solid #e8ecf3;padding:6px">{link(c)}</td>' for c in cells) + '</tr>'); continue
+    if mode == 'table' and ln and '\t' not in ln:
+        card.append('</table></div>'); mode = None
+    if not ln:
+        continue
+    if mode == 'list':
+        if ln.startswith('Besondere Kategorien') or ln.startswith('§'):
+            card.append('</ul>'); mode = None; card.append(f'<p>{link(ln)}</p>')
+        else:
+            card.append(f'<li>{link(ln)}</li>')
+        continue
+    card.append(f'<p>{link(ln)}</p>')
+if mode == 'list': card.append('</ul>')
+if mode == 'table': card.append('</table></div>')
+flush()
+write('avv.html', layout('de', 'avv', title, intro, ''.join(out)))
+
 print('built')
